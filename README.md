@@ -1,6 +1,6 @@
-# CosmicBot — Member Guide
+# Dischub — Member Guide
 
-CosmicBot is the bot behind this server's levels, economy, role menus, support tickets, giveaways, polls, and suggestions. This guide is for members: it covers what you can use, not how the server is configured.
+Dischub is the bot behind this server's levels, economy, role menus, support tickets, giveaways, polls, and suggestions. This guide is for members: it covers what you can use, not how the server is configured.
 
 Nothing here is guaranteed to be switched on. Every feature is enabled per server, so the honest list of what is available where you are is the one `/help` shows you. Option names below are written as `option:` — Discord fills them in as you type.
 
@@ -218,7 +218,7 @@ You fill in a short form explaining your side, and it is posted to that server's
 
 ## Moderation and rules
 
-CosmicBot gives staff warnings, timeouts, kicks, bans, and automatic filters. These are moderation tools rather than member commands, so you may never see them used and the bot won't discuss them with you.
+Dischub gives staff warnings, timeouts, kicks, bans, and automatic filters. These are moderation tools rather than member commands, so you may never see them used and the bot won't discuss them with you.
 
 Warnings are counted: by default a member is timed out at three and kicked at five, though the server can change those numbers. If you think an action against you was a mistake, use the server's appeal process rather than arguing it out in public channels.
 
@@ -244,4 +244,4 @@ Event logs are separate from that. Depending on what the server has configured a
 
 ---
 
-*CosmicBot is configured separately in every server, so not every command or feature here will exist where you are. `/help` shows what does, and the server's staff can explain the rest.*
+*Dischub is configured separately in every server, so not every command or feature here will exist where you are. `/help` shows what does, and the server's staff can explain the rest.*
