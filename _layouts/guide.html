@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · Dischub Docs</title>
+  <meta name="description" content="{{ page.summary | escape }}">
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to guide</a>
+  <header><div class="header-inner"><a class="brand" href="./">Dischub <span>Docs</span></a></div></header>
+  <div class="shell">
+    <nav aria-label="Member guides">
+      {% assign guides = site.pages | where: "layout", "guide" | sort: "order" %}
+      {% for guide in guides %}
+        <a href="{% if guide.order == 1 %}./{% else %}{{ guide.url | remove_first: '/' }}{% endif %}"{% if guide.url == page.url %} aria-current="page"{% endif %}>{{ guide.title | escape }}</a>
+      {% endfor %}
+    </nav>
+    <main id="content">
+      <h1>{{ page.title | escape }}</h1>
+      <p class="summary">{{ page.summary | escape }}</p>
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>
